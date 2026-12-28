@@ -91,15 +91,15 @@ Checks include **UAE TRN** and **India GSTIN** formats; doubtful documents pause
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/sampro14/story2game"><img src="https://raw.githubusercontent.com/sampro14/story2game/main/docs/images/gameplay.png" alt="story2game: title card, a three-way choice, and a character recalling an earlier choice" width="100%" /></a>
+<a href="https://sampro14.github.io/story2game/"><img src="https://raw.githubusercontent.com/sampro14/story2game/main/docs/images/gameplay.png" alt="story2game: title card, a three-way choice, and a character recalling an earlier choice" width="100%" /></a>
 
 ### [story2game](https://github.com/sampro14/story2game)
 
 Turns a microdrama script into a playable choice game where characters remember what you did.
 
-Agents write data, never game code. A validator in the graph simulates **all 2,187 paths** of the sample game and sends each continuity error back to the agent that caused it.
+Agents write data, never game code. A validator in the graph simulates **all 2,187 paths** of the hand-written reference game and sends each continuity error back to the agent that caused it.
 
-[Code](https://github.com/sampro14/story2game) · runs offline with no API key
+[**▶ Play the reference game**](https://sampro14.github.io/story2game/) (runs in your browser) · [Code](https://github.com/sampro14/story2game)
 
 <sub>LangGraph · FastAPI · Pydantic · JavaScript · Docker</sub>
 
