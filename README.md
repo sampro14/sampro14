@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  MTech CSE, IIT Hyderabad · Agentic AI Developer at <b>Amgo Games</b> · Hyderabad, India (UTC+5:30, full UK and UAE working-day overlap)
+  MTech CSE, IIT Hyderabad · Agentic AI Developer at <b>Amgo Games</b> · Hyderabad, India (UTC+5:30, full UK and UAE overlap, flexible for US hours)
 </p>
 
 <p align="center">
@@ -88,10 +88,43 @@ Checks include **UAE TRN** and **India GSTIN** formats; doubtful documents pause
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://sampro14.github.io/story2game/"><img src="https://raw.githubusercontent.com/sampro14/story2game/main/docs/images/gameplay.png" alt="story2game: title card, a three-way choice, and a character recalling an earlier choice" width="100%" /></a>
+
+### [story2game](https://github.com/sampro14/story2game)
+
+Turns a microdrama script into a playable choice game where characters remember what you did.
+
+Agents write data, never game code. A validator in the graph simulates **all 2,187 paths** of the hand-written reference game and sends each continuity error back to the agent that caused it.
+
+[**▶ Play the reference game**](https://sampro14.github.io/story2game/) (runs in your browser) · [Code](https://github.com/sampro14/story2game)
+
+<sub>LangGraph · FastAPI · Pydantic · JavaScript · Docker</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/sampro14/reelkit"><img src="https://raw.githubusercontent.com/sampro14/reelkit/main/docs/demo.gif" alt="Reelkit sample: a vertical reel with large words tucked behind the skyline" width="50%" /></a>
+
+### [Reelkit](https://github.com/sampro14/reelkit)
+
+Photos and clips in, a finished vertical reel out, cut to music written for it.
+
+Any vision LLM writes the storyboard as JSON; a plan checker reports every problem at once so the model can **repair its own mistakes** before rendering.
+
+[Code](https://github.com/sampro14/reelkit)
+
+<sub>Python · OpenCV · FFmpeg · FastAPI · multi-provider LLM layer</sub>
+
+</td>
+</tr>
 </table>
 
 ## Also built
 
+- **[local-vision-agent](https://github.com/sampro14/local-vision-agent):** a coding agent for vision and reasoning models, local or hosted, that checks its own screenshots and never executes a tool call drafted while thinking.
 - **[Agentic Game Builder](https://github.com/sampro14/agentic-game-builder):** describe a game in plain English, and agents clarify, plan, build, validate and repair it into a playable browser game. [2-minute video](https://drive.google.com/file/d/1CUDBPYp_mgWnRbgeW4WAUWuMQs6DjtGV/view?usp=drive_link).
 - **[Text-to-image diffusion](https://github.com/sampro14/Text-to-Animated-video):** a latent diffusion pipeline built from parts: a VAE with an adversarial loss, a CLIP-style text encoder and a conditional UNet.
 
